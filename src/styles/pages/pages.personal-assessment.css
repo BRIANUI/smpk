@@ -1,0 +1,45 @@
+.artistic-assessment-page { min-height: 100vh; background: #f7f5f2; color: #292438; font-family: inherit; }
+.artistic-assessment-page * { box-sizing: border-box; }
+.artistic-assessment-page .assessment-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1200px; margin: 0 auto; padding: 20px 28px; }
+.artistic-assessment-page .assessment-brand { display: flex; flex-direction: column; color: #362277; font-size: 18px; font-weight: 800; line-height: 1; letter-spacing: .08em; text-decoration: none; }
+.artistic-assessment-page .assessment-brand small { margin-top: 5px; font-size: 8px; letter-spacing: .12em; }
+.artistic-assessment-page .assessment-header nav { display: flex; align-items: center; gap: clamp(12px, 2.5vw, 30px); }
+.artistic-assessment-page .assessment-header nav a { color: #40394c; font-size: 13px; font-weight: 600; text-decoration: none; }
+.artistic-assessment-page .assessment-header nav .assessment-call { padding: 11px 16px; border-radius: 999px; background: #362277; color: white; }
+.artistic-assessment-page .assessment-main { display: grid; grid-template-columns: minmax(0, .85fr) minmax(420px, 1.15fr); align-items: start; gap: clamp(36px, 7vw, 96px); max-width: 1100px; margin: 0 auto; padding: clamp(38px, 7vw, 84px) 28px; }
+.artistic-assessment-page .assessment-intro { padding-top: 24px; }
+.artistic-assessment-page .assessment-eyebrow, .artistic-assessment-page .assessment-form-heading > span { color: #715b99; font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+.artistic-assessment-page .assessment-intro h1 { max-width: 10em; margin: 16px 0; color: #2c2440; font-size: clamp(38px, 5vw, 58px); line-height: 1.02; letter-spacing: -.04em; }
+.artistic-assessment-page .assessment-intro > p { max-width: 34em; color: #686271; font-size: 16px; line-height: 1.7; }
+.artistic-assessment-page .assessment-contact-card { display: flex; flex-direction: column; gap: 8px; margin-top: 34px; padding: 20px 22px; border: 1px solid #e5e0e9; border-radius: 16px; background: #fff; }
+.artistic-assessment-page .assessment-contact-card strong { font-size: 13px; }
+.artistic-assessment-page .assessment-contact-card a { color: #554080; font-size: 18px; font-weight: 700; text-decoration: none; }
+.artistic-assessment-page .assessment-form { display: flex; flex-direction: column; gap: 10px; padding: clamp(24px, 4vw, 40px); border: 1px solid #ece8ef; border-radius: 22px; background: #fff; box-shadow: 0 20px 60px rgb(46 35 66 / 9%); }
+.artistic-assessment-page .assessment-form-heading { margin-bottom: 12px; }
+.artistic-assessment-page .assessment-form-heading h2 { margin: 8px 0 5px; color: #2c2440; font-size: 25px; }
+.artistic-assessment-page .assessment-form-heading p { margin: 0; color: #77717e; font-size: 13px; line-height: 1.5; }
+.artistic-assessment-page .assessment-form label { margin-top: 8px; color: #3c3548; font-size: 13px; font-weight: 700; }
+.artistic-assessment-page .assessment-form label span { color: #8b8590; font-weight: 400; }
+.artistic-assessment-page .assessment-form input, .artistic-assessment-page .assessment-form select, .artistic-assessment-page .assessment-form textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid #dcd6e2; border-radius: 10px; outline: none; background: #fff; color: #292438; font: inherit; font-size: 14px; }
+.artistic-assessment-page .assessment-form textarea { min-height: 104px; resize: vertical; }
+.artistic-assessment-page .assessment-form input:focus, .artistic-assessment-page .assessment-form select:focus, .artistic-assessment-page .assessment-form textarea:focus { border-color: #765bb1; box-shadow: 0 0 0 3px rgb(118 91 177 / 14%); }
+.artistic-assessment-page .assessment-fields-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.artistic-assessment-page .assessment-fields-row > div { display: flex; flex-direction: column; gap: 10px; }
+.artistic-assessment-page .assessment-form button { display: flex; align-items: center; justify-content: space-between; min-height: 52px; margin-top: 12px; padding: 0 18px; border: 0; border-radius: 999px; background: #362277; color: white; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.artistic-assessment-page .assessment-form button:hover { background: #49348e; }
+.artistic-assessment-page .assessment-privacy { margin-top: 4px; color: #7a7481; font-size: 11px; line-height: 1.5; }
+.artistic-assessment-page .assessment-footer { display: flex; justify-content: space-between; gap: 16px; max-width: 1100px; margin: 0 auto; padding: 20px 28px 32px; border-top: 1px solid #e6e1e9; color: #77717e; font-size: 12px; }
+.artistic-assessment-page .assessment-footer a { color: #554080; font-weight: 700; text-decoration: none; }
+@media (max-width: 760px) {
+  .artistic-assessment-page .assessment-header { align-items: flex-start; padding: 16px; }
+  .artistic-assessment-page .assessment-header nav { justify-content: flex-end; flex-wrap: wrap; gap: 10px 14px; }
+  .artistic-assessment-page .assessment-header nav a { font-size: 11px; }
+  .artistic-assessment-page .assessment-header nav a:nth-child(3) { display: none; }
+  .artistic-assessment-page .assessment-main { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 34px 16px; }
+  .artistic-assessment-page .assessment-intro { padding-top: 0; }
+  .artistic-assessment-page .assessment-intro h1 { max-width: 12em; }
+  .artistic-assessment-page .assessment-contact-card { margin-top: 20px; }
+  .artistic-assessment-page .assessment-form { padding: 22px 18px; border-radius: 16px; }
+  .artistic-assessment-page .assessment-footer { padding: 18px 16px 26px; }
+}
+@media (max-width: 480px) { .artistic-assessment-page .assessment-fields-row { grid-template-columns: minmax(0,1fr); gap: 0; } }
