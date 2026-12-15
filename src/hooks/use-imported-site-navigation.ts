@@ -79,11 +79,11 @@ export function useImportedSiteNavigation() {
     setMobileMenuOpen(true);
   };
 
-  const closeMobileMenu = () => {
+  const closeMobileMenu = (restoreFocus = true) => {
     setMobileMenuOpen(false);
     setMobileSubmenuTitle("");
     setMobileSubmenuMarkup("");
-    mobileMenuTriggerRef.current?.focus();
+    if (restoreFocus) mobileMenuTriggerRef.current?.focus({ preventScroll: true });
   };
 
   const openMobileSubmenu = (link: HTMLAnchorElement) => {
@@ -104,6 +104,20 @@ export function useImportedSiteNavigation() {
       : "#mobile-navigation .mobile-main-view .menu-link";
     document.querySelector<HTMLElement>(selector)?.focus();
   }, [mobileMenuOpen, mobileSubmenuTitle]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+
+    const closeAfterNavigation = (event: MouseEvent) => {
+      if (!(event.target instanceof Element)) return;
+      const link = event.target.closest<HTMLAnchorElement>("#mobile-navigation a[href]");
+      if (!link) return;
+      closeMobileMenu(false);
+    };
+
+    document.addEventListener("click", closeAfterNavigation, true);
+    return () => document.removeEventListener("click", closeAfterNavigation, true);
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     if (!activeNavMenu && !mobileMenuOpen) return;

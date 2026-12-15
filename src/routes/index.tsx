@@ -348,7 +348,7 @@ function Index() {
             <button className="mobile-close-btn justify-center [backdrop-filter:blur(10px)]" type="button" aria-label="Close menu" onClick={navigation.closeMobileMenu}>×</button>
             <div className="mobile-scroll">
               <div className={`mobile-nav-container flex-col ${navigation.mobileSubmenuTitle ? "show-submenu" : ""}`} id="mobile-container">
-                <div className="mobile-main-view flex-1 flex-col" onClick={event => { const target = event.target; if (!(target instanceof Element)) return; const link = target.closest("a.menu-link.has-submenu"); if (!(link instanceof HTMLAnchorElement)) return; event.preventDefault(); navigation.openMobileSubmenu(link); }}>
+                <div className="mobile-main-view flex-1 flex-col">
                   <div className="main-menu-content flex-1">
                     <div className="menu-item">
                       <a className="menu-link" data-submenu="hair-transplant" data-submenu-title="Hair Transplant" href="/pages/hair-transplant-costs">
